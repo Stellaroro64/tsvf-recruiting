@@ -270,6 +270,66 @@ def estimate_international(name: Optional[str]) -> str:
     return "Unknown"
 
 
+def detect_gender_from_pronouns(ws_peer, ws_interview, data: "TSVFData"):
+    """
+    Detect gender by counting he/him vs she/her pronouns in peer references
+    and interview feedback text. Overrides name-based gender estimation.
+    """
+    pronoun_counts: dict[str, dict[str, int]] = {}
+
+    def count_pronouns_in_text(text: str) -> tuple[int, int]:
+        words = text.lower().split()
+        he = sum(1 for w in words if w in ('he', 'his', 'him', 'himself'))
+        she = sum(1 for w in words if w in ('she', 'her', 'hers', 'herself'))
+        return he, she
+
+    # Peer Raw: col 4 = candidate name, cols 5-9 = review text
+    if ws_peer:
+        for r in range(2, ws_peer.max_row + 1):
+            candidate = ws_peer.cell(r, 4).value
+            if not candidate or not isinstance(candidate, str):
+                continue
+            candidate = candidate.strip()
+            if candidate not in pronoun_counts:
+                pronoun_counts[candidate] = {"he": 0, "she": 0}
+            for c in range(5, 10):
+                v = ws_peer.cell(r, c).value
+                if v and isinstance(v, str):
+                    he, she = count_pronouns_in_text(v)
+                    pronoun_counts[candidate]["he"] += he
+                    pronoun_counts[candidate]["she"] += she
+
+    # Interview Raw: col 3 = candidate name, cols 6+ = review text
+    if ws_interview:
+        for r in range(2, ws_interview.max_row + 1):
+            candidate = ws_interview.cell(r, 3).value
+            if not candidate or not isinstance(candidate, str):
+                continue
+            candidate = candidate.strip()
+            if candidate not in pronoun_counts:
+                pronoun_counts[candidate] = {"he": 0, "she": 0}
+            for c in range(6, ws_interview.max_column + 1):
+                v = ws_interview.cell(r, c).value
+                if v and isinstance(v, str):
+                    he, she = count_pronouns_in_text(v)
+                    pronoun_counts[candidate]["he"] += he
+                    pronoun_counts[candidate]["she"] += she
+
+    # Apply to candidates
+    updated = 0
+    for email, c in data.candidates.items():
+        cname = c.get("name", "")
+        counts = pronoun_counts.get(cname)
+        if counts:
+            if counts["she"] > counts["he"]:
+                c["gender"] = "Female"
+                updated += 1
+            elif counts["he"] > counts["she"]:
+                c["gender"] = "Male"
+                updated += 1
+    print(f"[TSVF] Pronoun-based gender detection updated {updated} candidates.")
+
+
 # ---------------------------------------------------------------------------
 # Cell reader helper
 # ---------------------------------------------------------------------------
@@ -749,13 +809,20 @@ def parse_excel(filepath: str | Path) -> TSVFData:
         print(f"[TSVF] Integrated resume data for {sum(1 for c in data.candidates.values() if c.get('resume_data'))} candidates.")
 
     # ------------------------------------------------------------------
-    # 7. Extract skills for each candidate
+    # 7. Pronoun-based gender detection (overrides name-based heuristic)
+    # ------------------------------------------------------------------
+    ws_peer = wb["Peer Raw"] if "Peer Raw" in wb.sheetnames else None
+    ws_intraw = wb["Interview Raw"] if "Interview Raw" in wb.sheetnames else None
+    detect_gender_from_pronouns(ws_peer, ws_intraw, data)
+
+    # ------------------------------------------------------------------
+    # 8. Extract skills for each candidate
     # ------------------------------------------------------------------
     for email, c in data.candidates.items():
         c["skills"] = extract_skills(c)
 
     # ------------------------------------------------------------------
-    # 8. Load work experience estimates (if available)
+    # 9. Load work experience estimates (if available)
     # ------------------------------------------------------------------
     exp_path = Path(filepath).parent / "work_experience_years.json"
     if exp_path.exists():
