@@ -1,0 +1,1109 @@
+[
+  {
+    "candidate_name": "Dante Pemberton",
+    "toc_number": 1,
+    "page": 8,
+    "is_international": false,
+    "nationality_hint": "US",
+    "undergrad_school": "College of the Holy Cross",
+    "undergrad_location": "US",
+    "prior_companies": [
+      "Ernst & Young LLP",
+      "State Street Bank & Trust",
+      "Lululemon Athletica"
+    ],
+    "prior_titles": [
+      "Senior Business Consultant, Strategy & Transformation",
+      "Staff Business Consultant, Strategy & Transformation",
+      "Senior Associate, Professional Development Program (PDP)",
+      "Retail Sales Associate"
+    ],
+    "skills": [
+      "M&A project management",
+      "technology deployment",
+      "ERP deployment",
+      "finance",
+      "restructuring",
+      "DEI",
+      "ESG"
+    ],
+    "background_category": "Consulting"
+  },
+  {
+    "candidate_name": "Ronan Blackwell",
+    "toc_number": 9,
+    "page": 16,
+    "is_international": true,
+    "nationality_hint": "Kuwaiti",
+    "undergrad_school": "Kuwait University",
+    "undergrad_location": "Kuwait",
+    "prior_companies": [
+      "Public Institution for Social Security",
+      "Trio",
+      "NBK Capital",
+      "National Investments Company",
+      "Kuwait Investment Authority"
+    ],
+    "prior_titles": [
+      "Deputy Manager, Fixed Income",
+      "Partner",
+      "Senior Investment Products Analyst",
+      "Financial Analyst",
+      "Investment Trainee"
+    ],
+    "skills": [
+      "investment management",
+      "fixed income",
+      "private equity",
+      "M&A",
+      "CFA",
+      "financial modeling",
+      "fund management"
+    ],
+    "background_category": "Finance/Banking"
+  },
+  {
+    "candidate_name": "Marco Xavier",
+    "toc_number": 11,
+    "page": 18,
+    "is_international": false,
+    "nationality_hint": "US",
+    "undergrad_school": "Cornell University",
+    "undergrad_location": "US",
+    "prior_companies": [
+      "IBM Consulting"
+    ],
+    "prior_titles": [
+      "Managing Consultant & Product Lead, Federal HR & Talent Transformation",
+      "Managing Consultant, HR & Talent Transformation",
+      "Senior Consultant & Solution Manager, Workday Tiger Team",
+      "Associate Consultant, Talent Transformation"
+    ],
+    "skills": [
+      "HR technology",
+      "Workday",
+      "AI-driven HR tools",
+      "talent transformation",
+      "federal compliance",
+      "product management",
+      "change management"
+    ],
+    "background_category": "Consulting"
+  },
+  {
+    "candidate_name": "Suki Tate",
+    "toc_number": 27,
+    "page": 34,
+    "is_international": false,
+    "nationality_hint": "US",
+    "undergrad_school": "The George Washington University",
+    "undergrad_location": "US",
+    "prior_companies": [
+      "Kamala Harris for President",
+      "More Perfect (Rockefellers Philanthropy Advisers)",
+      "The Impact Project (The Hopewell Fund)",
+      "Freedom Virginia",
+      "270 Strategies"
+    ],
+    "prior_titles": [
+      "Deputy Program Development Director",
+      "Program Director",
+      "Deputy Engagement Director",
+      "Executive Director",
+      "Grassroots Mobilization Director",
+      "Engagement Associate"
+    ],
+    "skills": [
+      "program management",
+      "fundraising",
+      "civic engagement",
+      "advocacy",
+      "campaign strategy",
+      "grants management",
+      "coalition building"
+    ],
+    "background_category": "Nonprofit/Social Impact"
+  },
+  {
+    "candidate_name": "Nova Drake",
+    "toc_number": 42,
+    "page": 49,
+    "is_international": false,
+    "nationality_hint": "US",
+    "undergrad_school": "University of Virginia",
+    "undergrad_location": "US",
+    "prior_companies": [
+      "Oliver Wyman",
+      "Core Consulting Group"
+    ],
+    "prior_titles": [
+      "Associate, Pricing Sales & Marketing Group",
+      "Senior Consultant",
+      "Consultant"
+    ],
+    "skills": [
+      "pricing strategy",
+      "revenue management",
+      "data science analysis",
+      "Python",
+      "Alteryx",
+      "SQL",
+      "PowerBI",
+      "Tableau",
+      "workforce optimization"
+    ],
+    "background_category": "Consulting"
+  },
+  {
+    "candidate_name": "Kelton Burns",
+    "toc_number": 43,
+    "page": 50,
+    "is_international": false,
+    "nationality_hint": "US",
+    "undergrad_school": "Utah Valley University",
+    "undergrad_location": "US",
+    "prior_companies": [
+      "UI Charitable Advisors",
+      "Intermountain Health",
+      "Brigham Young University - Missionary Training Center",
+      "The Center for Social Impact - Utah Valley University"
+    ],
+    "prior_titles": [
+      "Director of Finance",
+      "Financial Analyst",
+      "Lead Language Instructor",
+      "Program Director"
+    ],
+    "skills": [
+      "finance",
+      "accounting",
+      "tax strategy",
+      "donor-advised funds",
+      "compensation modeling",
+      "data analytics",
+      "German language"
+    ],
+    "background_category": "Finance/Banking"
+  },
+  {
+    "candidate_name": "Arlo Grant",
+    "toc_number": 46,
+    "page": 53,
+    "is_international": false,
+    "nationality_hint": "US",
+    "undergrad_school": "University of Utah, David Eccles School of Business",
+    "undergrad_location": "US",
+    "prior_companies": [
+      "Bain & Company",
+      "The Nature Conservancy",
+      "Citigroup Global Markets"
+    ],
+    "prior_titles": [
+      "Consultant",
+      "Senior Associate Consultant",
+      "Associate Consultant",
+      "Methane Markets Extern",
+      "Summer Analyst, Sales & Trading - Fixed Income"
+    ],
+    "skills": [
+      "management consulting",
+      "due diligence",
+      "market analysis",
+      "investment frameworks",
+      "financial modeling",
+      "strategy"
+    ],
+    "background_category": "Consulting"
+  },
+  {
+    "candidate_name": "Sebastian Crane",
+    "toc_number": 74,
+    "page": 81,
+    "is_international": false,
+    "nationality_hint": "US",
+    "undergrad_school": "University of Lynchburg",
+    "undergrad_location": "US",
+    "prior_companies": [
+      "World Bank Group",
+      "The Bridgespan Group",
+      "Social Finance",
+      "Sendwave",
+      "Partners in Health (PIH)"
+    ],
+    "prior_titles": [
+      "Strategy Consultant, LATAM and Caribbean Team",
+      "Strategy Consultant, Advisory",
+      "Senior Summer Associate, Impact Investing and Advisory",
+      "Market Launcher, Growth and Marketing Department",
+      "Major and Principal Gifts Coordinator"
+    ],
+    "skills": [
+      "strategy consulting",
+      "financial data analytics",
+      "impact investing",
+      "market analysis",
+      "SQL",
+      "CRM management",
+      "Haitian Creole",
+      "French"
+    ],
+    "background_category": "Consulting"
+  },
+  {
+    "candidate_name": "Wesley Gallagher",
+    "toc_number": 86,
+    "page": 93,
+    "is_international": true,
+    "nationality_hint": "Canadian",
+    "undergrad_school": "University of Alberta",
+    "undergrad_location": "Canada",
+    "prior_companies": [
+      "Alpine Vistas Capital",
+      "Manulife/John Hancock",
+      "Canalyst",
+      "Renewal Funds"
+    ],
+    "prior_titles": [
+      "Managing Associate (Pre-MBA Internship)",
+      "Manager Strategy, Global Marketing",
+      "Senior Analyst, Global Asset Management",
+      "Equity Research Associate",
+      "Venture Capital Analyst"
+    ],
+    "skills": [
+      "deal sourcing",
+      "financial modeling",
+      "LBO models",
+      "marketing strategy",
+      "AI strategy",
+      "gap analysis",
+      "CFA",
+      "CAPM"
+    ],
+    "background_category": "Finance/Banking"
+  },
+  {
+    "candidate_name": "Calvin Ellis",
+    "toc_number": 87,
+    "page": 94,
+    "is_international": false,
+    "nationality_hint": "US",
+    "undergrad_school": "Williams College",
+    "undergrad_location": "US",
+    "prior_companies": [
+      "Aux Insights, LLC",
+      "Social Finance, Inc",
+      "Ampush Media, LLC (Acquired by Tinuiti)"
+    ],
+    "prior_titles": [
+      "Associate, Growth Consulting",
+      "Associate Director; Senior Associate",
+      "Associate",
+      "Senior Growth Marketing Analyst",
+      "Growth Marketing Analyst"
+    ],
+    "skills": [
+      "growth consulting",
+      "marketing analytics",
+      "impact investing",
+      "lead generation",
+      "campaign strategy",
+      "SQL",
+      "Spanish",
+      "Italian",
+      "French"
+    ],
+    "background_category": "Consulting"
+  },
+  {
+    "candidate_name": "Omar Barlow",
+    "toc_number": 88,
+    "page": 95,
+    "is_international": false,
+    "nationality_hint": "US",
+    "undergrad_school": "Washington University in St. Louis",
+    "undergrad_location": "US",
+    "prior_companies": [
+      "Bain & Company",
+      "United Nations World Food Programme",
+      "Inspire Nonprofit Consulting"
+    ],
+    "prior_titles": [
+      "Consultant",
+      "Consultant (Externship)",
+      "Case Team Leader"
+    ],
+    "skills": [
+      "management consulting",
+      "strategy",
+      "portfolio strategy",
+      "TAM/SAM modeling",
+      "pricing",
+      "HR transformation",
+      "private equity due diligence",
+      "Excel",
+      "PowerPoint",
+      "VBA",
+      "French"
+    ],
+    "background_category": "Consulting"
+  },
+  {
+    "candidate_name": "Hannah Holloway",
+    "toc_number": 100,
+    "page": 107,
+    "is_international": false,
+    "nationality_hint": "US",
+    "undergrad_school": "College of William and Mary",
+    "undergrad_location": "US",
+    "prior_companies": [
+      "Booz Allen Hamilton",
+      "Whale Rock Capital",
+      "Netcapital"
+    ],
+    "prior_titles": [
+      "Health Account, Senior Consultant",
+      "Health Account, Consultant",
+      "ESG Research Intern",
+      "Business Development Intern",
+      "Research Intern"
+    ],
+    "skills": [
+      "healthcare consulting",
+      "business case analysis",
+      "data modeling",
+      "Excel",
+      "ESG research",
+      "government contracting"
+    ],
+    "background_category": "Consulting"
+  },
+  {
+    "candidate_name": "Remi Fletcher",
+    "toc_number": 115,
+    "page": 122,
+    "is_international": false,
+    "nationality_hint": "US",
+    "undergrad_school": "Boston University",
+    "undergrad_location": "US",
+    "prior_companies": [
+      "Flyby Robotics",
+      "United States Army"
+    ],
+    "prior_titles": [
+      "Business Development Intern",
+      "Plans Officer, 7th Special Forces Group",
+      "Team Commander, Civil Affairs Team 252",
+      "Deputy Operations Chief, E Co, 92nd Civil Affairs Battalion",
+      "Engineer Officer, 1st Brigade Combat Team"
+    ],
+    "skills": [
+      "military leadership",
+      "business development",
+      "telemedicine",
+      "drone policy",
+      "NATO operations",
+      "Russian language",
+      "TS/SCI clearance"
+    ],
+    "background_category": "Military"
+  },
+  {
+    "candidate_name": "Rhea Emerson",
+    "toc_number": 120,
+    "page": 127,
+    "is_international": true,
+    "nationality_hint": "Kenyan",
+    "undergrad_school": "Union College",
+    "undergrad_location": "US",
+    "prior_companies": [
+      "Alterra Capital Partners (PE Fund)",
+      "Incofin Investment Management"
+    ],
+    "prior_titles": [
+      "Associate, Investment Team",
+      "Associate, Technical Assistance",
+      "Analyst, Investment Team"
+    ],
+    "skills": [
+      "financial modeling",
+      "valuation",
+      "capital structure analysis",
+      "due diligence",
+      "market research",
+      "project management",
+      "Swahili",
+      "French"
+    ],
+    "background_category": "Finance/Banking"
+  },
+  {
+    "candidate_name": "Grayson Dawson",
+    "toc_number": 121,
+    "page": 128,
+    "is_international": false,
+    "nationality_hint": "US",
+    "undergrad_school": "Northeastern University",
+    "undergrad_location": "US",
+    "prior_companies": [
+      "Americares",
+      "Burnham Rosen Group",
+      "One Summit"
+    ],
+    "prior_titles": [
+      "Manager, Training and Capacity Building, Humanitarian Programs",
+      "Interim Senior Manager, Global Roster, Humanitarian Programs",
+      "Senior Associate, Global Readiness, Emergency Programs",
+      "Associate, Global Readiness, Emergency Programs",
+      "Workshop Coordinator & Research Analyst",
+      "Development and Public Relations Co-Op"
+    ],
+    "skills": [
+      "humanitarian program management",
+      "training & capacity building",
+      "emergency response",
+      "Salesforce",
+      "global operations",
+      "stakeholder engagement"
+    ],
+    "background_category": "Nonprofit/Social Impact"
+  },
+  {
+    "candidate_name": "Santos Sullivan",
+    "toc_number": 128,
+    "page": 135,
+    "is_international": false,
+    "nationality_hint": "US",
+    "undergrad_school": "California Polytechnic State University",
+    "undergrad_location": "US",
+    "prior_companies": [
+      "Massachusetts General Hospital",
+      "California Polytechnic State University"
+    ],
+    "prior_titles": [
+      "Clinical Research Coordinator II, Center for Genomic Medicine",
+      "Lab Manager, Psychology and Child Development Department",
+      "Lead Research Assistant",
+      "Research Assistant"
+    ],
+    "skills": [
+      "clinical research",
+      "data analysis",
+      "R",
+      "Excel",
+      "PowerPoint",
+      "project management",
+      "qualitative research",
+      "mixed-methods research"
+    ],
+    "background_category": "Healthcare"
+  },
+  {
+    "candidate_name": "Dylan Jensen",
+    "toc_number": 129,
+    "page": 136,
+    "is_international": false,
+    "nationality_hint": "US",
+    "undergrad_school": "Boston College, Carroll School of Management",
+    "undergrad_location": "US",
+    "prior_companies": [
+      "The Board of Life",
+      "Northeast Capital (NekCap.com)",
+      "Plush Studio (PlushStudioLA.com)",
+      "PwC"
+    ],
+    "prior_titles": [
+      "Head of Strategy & Operations",
+      "Partner & Cofounder",
+      "Founding Partner",
+      "Senior Associate, Financial Services Innovation"
+    ],
+    "skills": [
+      "financial modeling",
+      "strategy",
+      "entrepreneurship",
+      "venture capital",
+      "brand activations",
+      "automation tools",
+      "Alteryx",
+      "Tableau",
+      "SQL",
+      "VBA",
+      "Bloomberg",
+      "French"
+    ],
+    "background_category": "Entrepreneurship/Startup"
+  },
+  {
+    "candidate_name": "Jace Iverson",
+    "toc_number": 155,
+    "page": 162,
+    "is_international": false,
+    "nationality_hint": "US",
+    "undergrad_school": "Columbia University, Columbia College",
+    "undergrad_location": "US",
+    "prior_companies": [
+      "PricewaterhouseCoopers (PwC): Strategy&",
+      "Charity Brands Consulting"
+    ],
+    "prior_titles": [
+      "Senior Associate, Industrial Products and Services",
+      "Associate, Industrial Products and Services",
+      "Account Executive"
+    ],
+    "skills": [
+      "strategic consulting",
+      "financial modeling",
+      "data analytics",
+      "Excel",
+      "Alteryx",
+      "Tableau",
+      "Power BI",
+      "energy consulting",
+      "Slavic Studies"
+    ],
+    "background_category": "Consulting"
+  },
+  {
+    "candidate_name": "Margot Shepard",
+    "toc_number": 170,
+    "page": 177,
+    "is_international": false,
+    "nationality_hint": "US",
+    "undergrad_school": "Colby College",
+    "undergrad_location": "US",
+    "prior_companies": [
+      "Bank of America",
+      "Guidepoint"
+    ],
+    "prior_titles": [
+      "Associate, Business Selection & Conflicts (BSC)",
+      "Associate Moderator, Guidepoint Insights"
+    ],
+    "skills": [
+      "conflict clearance",
+      "M&A transactions",
+      "risk management",
+      "vendor management",
+      "financial analysis",
+      "Japanese (fluent)"
+    ],
+    "background_category": "Finance/Banking"
+  },
+  {
+    "candidate_name": "Xavier Zimmerman",
+    "toc_number": 174,
+    "page": 181,
+    "is_international": false,
+    "nationality_hint": "US",
+    "undergrad_school": "Ursinus College",
+    "undergrad_location": "US",
+    "prior_companies": [
+      "SEI Investments",
+      "Hamilton Lane",
+      "Drexel University Office of Investments",
+      "Board of Pensions for the Presbyterian Church (USA)"
+    ],
+    "prior_titles": [
+      "Senior Analyst, Private Assets Team",
+      "Analyst, Private Markets Analytics",
+      "Investment Analyst",
+      "Investment Associate"
+    ],
+    "skills": [
+      "private equity",
+      "credit management",
+      "fund due diligence",
+      "Power BI",
+      "financial modeling",
+      "real estate analysis",
+      "CFA",
+      "French"
+    ],
+    "background_category": "Finance/Banking"
+  },
+  {
+    "candidate_name": "Kai Whitmore",
+    "toc_number": 178,
+    "page": 185,
+    "is_international": false,
+    "nationality_hint": "US",
+    "undergrad_school": "University of Richmond",
+    "undergrad_location": "US",
+    "prior_companies": [
+      "Verdant Ventures",
+      "CarGurus (CarOffer)",
+      "SL Kone, LLC",
+      "FTI Consulting, Inc"
+    ],
+    "prior_titles": [
+      "MBA Venture Fellow",
+      "Group Product Manager",
+      "Senior Product Manager",
+      "Engagement Manager",
+      "Managing Consultant",
+      "Senior Consultant, Office of the CFO Solutions"
+    ],
+    "skills": [
+      "product management",
+      "venture capital",
+      "financial modeling",
+      "SaaS",
+      "M&A",
+      "zero-based budgeting",
+      "FP&A",
+      "NetSuite",
+      "Oracle HFM",
+      "PowerBI"
+    ],
+    "background_category": "Tech/Engineering"
+  },
+  {
+    "candidate_name": "Alice Archer",
+    "toc_number": 183,
+    "page": 190,
+    "is_international": false,
+    "nationality_hint": "US",
+    "undergrad_school": "Dartmouth College",
+    "undergrad_location": "US",
+    "prior_companies": [
+      "BrightFarms, Inc.",
+      "J.P. Morgan Securities",
+      "Paine Schwartz Partners"
+    ],
+    "prior_titles": [
+      "Senior Strategic Finance Analyst",
+      "Financial Analyst",
+      "Investment Banking Analyst - Leveraged Finance",
+      "Summer Analyst"
+    ],
+    "skills": [
+      "financial analysis",
+      "budgeting",
+      "forecasting",
+      "investment banking",
+      "leveraged finance",
+      "FP&A",
+      "NetSuite",
+      "French"
+    ],
+    "background_category": "Finance/Banking"
+  },
+  {
+    "candidate_name": "Lydia Lawson",
+    "toc_number": 213,
+    "page": 220,
+    "is_international": false,
+    "nationality_hint": "US",
+    "undergrad_school": "University of Texas at Austin",
+    "undergrad_location": "US",
+    "prior_companies": [
+      "Audible",
+      "Peloton",
+      "EveryHealth",
+      "Whole Foods Market"
+    ],
+    "prior_titles": [
+      "Retention Marketing Manager",
+      "Associate Lifecycle Manager",
+      "Marketing Manager",
+      "Technical Lifecycle Manager",
+      "Senior Digital Marketing Manager",
+      "Digital Marketing Manager",
+      "Associate Digital Marketing Manager"
+    ],
+    "skills": [
+      "digital marketing",
+      "lifecycle marketing",
+      "CRM",
+      "retention strategy",
+      "email marketing",
+      "ecommerce",
+      "Spanish",
+      "French"
+    ],
+    "background_category": "Tech/Engineering"
+  },
+  {
+    "candidate_name": "Jerome Jameson",
+    "toc_number": 220,
+    "page": 227,
+    "is_international": null,
+    "nationality_hint": "US or Hispanic/Latino",
+    "undergrad_school": "University of California, Santa Barbara",
+    "undergrad_location": "US",
+    "prior_companies": [
+      "Deloitte & Touche LLP",
+      "StepUp LA",
+      "Deloitte Advisory Committee"
+    ],
+    "prior_titles": [
+      "Audit Senior - Financial Services Industry",
+      "Audit Associate",
+      "Team Lead",
+      "Senior Advisor"
+    ],
+    "skills": [
+      "financial audit",
+      "CPA",
+      "valuation",
+      "GAAP",
+      "IFRS",
+      "Power BI",
+      "Portuguese",
+      "Spanish",
+      "French"
+    ],
+    "background_category": "Finance/Banking"
+  },
+  {
+    "candidate_name": "Miles Kirkland",
+    "toc_number": 224,
+    "page": 231,
+    "is_international": false,
+    "nationality_hint": "US",
+    "undergrad_school": "Tufts University",
+    "undergrad_location": "US",
+    "prior_companies": [
+      "Pioneer Square Labs",
+      "Miles Kirkland (Self-employed)",
+      "Adobe",
+      "Microsoft",
+      "IDEO"
+    ],
+    "prior_titles": [
+      "Senior Product Designer",
+      "Fractional Product Design Lead",
+      "Adobe Creative Resident, Product Design",
+      "Program Manager",
+      "Venture Fellow"
+    ],
+    "skills": [
+      "product design",
+      "UX/UI",
+      "venture studio",
+      "prototyping",
+      "entrepreneurship",
+      "design thinking",
+      "French"
+    ],
+    "background_category": "Tech/Engineering"
+  },
+  {
+    "candidate_name": "Leo Forsythe",
+    "toc_number": 229,
+    "page": 236,
+    "is_international": true,
+    "nationality_hint": "Swiss",
+    "undergrad_school": "University of St. Gallen (HSG)",
+    "undergrad_location": "Switzerland",
+    "prior_companies": [
+      "Wenger Vieli",
+      "Homburger",
+      "Swisspor Management"
+    ],
+    "prior_titles": [
+      "Attorney-at-law, Associate, M&A/PE/VC",
+      "Junior Associate",
+      "Business Analyst, Group CFO Office"
+    ],
+    "skills": [
+      "M&A",
+      "corporate law",
+      "PE/VC",
+      "due diligence",
+      "legal documentation",
+      "business intelligence",
+      "Swiss German",
+      "English",
+      "French"
+    ],
+    "background_category": "Law"
+  },
+  {
+    "candidate_name": "Emma Winslow",
+    "toc_number": 230,
+    "page": 237,
+    "is_international": false,
+    "nationality_hint": "US",
+    "undergrad_school": "The George Washington University",
+    "undergrad_location": "US",
+    "prior_companies": [
+      "Foundation for American Innovation",
+      "United States Senate Committee on Small Business",
+      "Freelance Work"
+    ],
+    "prior_titles": [
+      "Research Fellow",
+      "Policy Technologist",
+      "Congressional Innovation Fellow - TechCongress",
+      "Software Engineer",
+      "Independent Writer and Data Consultant"
+    ],
+    "skills": [
+      "policy technology",
+      "data engineering",
+      "SQL",
+      "Python",
+      "R",
+      "JavaScript",
+      "React.js",
+      "web scraping",
+      "full-stack development",
+      "freelance writing"
+    ],
+    "background_category": "Government/Policy"
+  },
+  {
+    "candidate_name": "Emery Chandler",
+    "toc_number": 240,
+    "page": 247,
+    "is_international": false,
+    "nationality_hint": "US",
+    "undergrad_school": "Amherst College",
+    "undergrad_location": "US",
+    "prior_companies": [
+      "McKinsey & Company",
+      "Massachusetts General Hospital"
+    ],
+    "prior_titles": [
+      "Senior Analyst, Capabilities & Insights, Life Sciences",
+      "Analyst, Capabilities & Insights, Life Sciences",
+      "Clinical Research Coordinator, Center for Addiction Medicine"
+    ],
+    "skills": [
+      "GenAI",
+      "life sciences consulting",
+      "clinical trials",
+      "data analytics",
+      "Power BI",
+      "SAS",
+      "Qualtrics",
+      "UX Research"
+    ],
+    "background_category": "Consulting"
+  },
+  {
+    "candidate_name": "Marcus Reynolds",
+    "toc_number": 265,
+    "page": 272,
+    "is_international": false,
+    "nationality_hint": "US",
+    "undergrad_school": "Duke University",
+    "undergrad_location": "US",
+    "prior_companies": [
+      "Samvid Ventures",
+      "Huron Consulting Group",
+      "Charity Brands Consulting"
+    ],
+    "prior_titles": [
+      "Associate, Samvid Scholars",
+      "Associate, Higher Education Strategy and Operations",
+      "Senior Analyst, Higher Education Strategy and Operations",
+      "Analyst, Higher Education Strategy and Operations",
+      "Account Executive"
+    ],
+    "skills": [
+      "strategy consulting",
+      "higher education",
+      "HR & technology change management",
+      "ERP implementation",
+      "data analysis",
+      "financial modeling"
+    ],
+    "background_category": "Consulting"
+  },
+  {
+    "candidate_name": "Atlas Sterling",
+    "toc_number": 272,
+    "page": 279,
+    "is_international": false,
+    "nationality_hint": "US",
+    "undergrad_school": "Boston University",
+    "undergrad_location": "US",
+    "prior_companies": [
+      "Olde World Remedies Inc"
+    ],
+    "prior_titles": [
+      "Vice President",
+      "Co-founder and Chief of Business Development"
+    ],
+    "skills": [
+      "entrepreneurship",
+      "operations management",
+      "financial reporting",
+      "business development",
+      "retail management",
+      "cannabis industry",
+      "French"
+    ],
+    "background_category": "Other"
+  },
+  {
+    "candidate_name": "Aubrey Calloway",
+    "toc_number": 276,
+    "page": 283,
+    "is_international": false,
+    "nationality_hint": "US",
+    "undergrad_school": "Duke University",
+    "undergrad_location": "US",
+    "prior_companies": [
+      "DraftKings Inc",
+      "PwC"
+    ],
+    "prior_titles": [
+      "Manager, Financial Planning & Analysis, New Ventures",
+      "Senior Analyst, Financial Planning & Analysis, New Ventures",
+      "Analyst, Financial Planning & Analysis, Marketing & Promotions",
+      "Associate, Financial Planning & Analysis, Marketing & Promotions",
+      "Management Consulting Intern, Financial Services Advisory"
+    ],
+    "skills": [
+      "FP&A",
+      "financial modeling",
+      "forecasting",
+      "SQL",
+      "Python",
+      "Java",
+      "C",
+      "Tableau",
+      "Excel",
+      "PowerPoint",
+      "Spanish"
+    ],
+    "background_category": "Finance/Banking"
+  },
+  {
+    "candidate_name": "Rafael Lancaster",
+    "toc_number": 278,
+    "page": 285,
+    "is_international": false,
+    "nationality_hint": "US or Indian",
+    "undergrad_school": "University of Texas at Dallas",
+    "undergrad_location": "US",
+    "prior_companies": [
+      "Ernst & Young",
+      "Delaware Consulting",
+      "Oracle Corporation",
+      "Ericsson"
+    ],
+    "prior_titles": [
+      "Manager, Technology Consulting",
+      "Senior Consultant, Technology Consulting",
+      "Technology Consulting Analyst",
+      "Business Development Representative",
+      "Project Management Intern"
+    ],
+    "skills": [
+      "technology consulting",
+      "ERP transformation",
+      "Workday",
+      "SAP",
+      "business intelligence",
+      "Agile",
+      "Hindi",
+      "Kashmiri"
+    ],
+    "background_category": "Consulting"
+  },
+  {
+    "candidate_name": "Soren Prescott",
+    "toc_number": 284,
+    "page": 291,
+    "is_international": false,
+    "nationality_hint": "US",
+    "undergrad_school": "California Polytechnic University San Luis Obispo",
+    "undergrad_location": "US",
+    "prior_companies": [
+      "Eli Lilly and Company",
+      "Applied Biotechnology Institute",
+      "Vredevoe Microbiology Lab"
+    ],
+    "prior_titles": [
+      "Scientist",
+      "Scientist",
+      "Molecule Innovation Hub Intern",
+      "Research Associate"
+    ],
+    "skills": [
+      "drug development",
+      "FDA submissions",
+      "gene knockout",
+      "siRNA",
+      "microbiology",
+      "clinical research",
+      "pharmacology"
+    ],
+    "background_category": "Healthcare"
+  },
+  {
+    "candidate_name": "Wren Hartwell",
+    "toc_number": null,
+    "page": null,
+    "is_international": null,
+    "nationality_hint": null,
+    "undergrad_school": null,
+    "undergrad_location": null,
+    "prior_companies": null,
+    "prior_titles": null,
+    "skills": null,
+    "background_category": null,
+    "note": "NOT FOUND in resume book TOC"
+  },
+  {
+    "candidate_name": "Cora Graham",
+    "toc_number": null,
+    "page": null,
+    "is_international": null,
+    "nationality_hint": null,
+    "undergrad_school": null,
+    "undergrad_location": null,
+    "prior_companies": null,
+    "prior_titles": null,
+    "skills": null,
+    "background_category": null,
+    "note": "NOT FOUND in resume book TOC"
+  },
+  {
+    "candidate_name": "Nikolai Foster",
+    "toc_number": null,
+    "page": null,
+    "is_international": null,
+    "nationality_hint": null,
+    "undergrad_school": null,
+    "undergrad_location": null,
+    "prior_companies": null,
+    "prior_titles": null,
+    "skills": null,
+    "background_category": null,
+    "note": "NOT FOUND in resume book TOC"
+  },
+  {
+    "candidate_name": "Kayla Young",
+    "toc_number": null,
+    "page": null,
+    "is_international": null,
+    "nationality_hint": null,
+    "undergrad_school": null,
+    "undergrad_location": null,
+    "prior_companies": null,
+    "prior_titles": null,
+    "skills": null,
+    "background_category": null,
+    "note": "NOT FOUND in resume book TOC (Naomi Aldridge #290 exists but is a different person)"
+  },
+  {
+    "candidate_name": "Rowan Brinkley",
+    "toc_number": null,
+    "page": null,
+    "is_international": null,
+    "nationality_hint": null,
+    "undergrad_school": null,
+    "undergrad_location": null,
+    "prior_companies": null,
+    "prior_titles": null,
+    "skills": null,
+    "background_category": null,
+    "note": "NOT FOUND in resume book TOC (Kelly Ward #275 and Aubrey Calloway #276 exist but no Rowan Brinkley)"
+  }
+]
